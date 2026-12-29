@@ -92,6 +92,7 @@ Web de María José Rivas, makeup artist: https://toniolive.github.io/web-ceo/ma
 | Archivo | Qué es |
 |---|---|
 | `maria-jose/index.html` | Versión 3 (dic 2026), con lo que pidió en sus notas y por WhatsApp: estilo de las referencias Portfolio, Softly Simple y Serrina en morado; fondos blancos, letras negras y toques granate; portada con su nombre encima de su foto y la frase de su tarjeta «Belleza que destaca tu esencia»; monograma MRG; Sobre mí con su texto; CV (Ana Salmerón, máster, técnico; freelance y Beso Cosmetics; 5 especialidades); trabajos en sus 4 categorías con filtros y visor (cada look con sus fotos y su descripción del book); contacto con teléfono, email, Instagram, TikTok y WhatsApp. Melara Glow quitada hasta que arranque |
+| `maria-jose/v4/` | Prueba: la misma v3 con su foto sin fondo saliendo de un arco lila (para elegir entre las dos) |
 | `maria-jose/img/` | Fotos de trabajos recortadas de su PDF «Portfolio María José Rivas» (webp) |
 | `maria-jose/v2/`, `maria-jose/v1/` | Propuestas anteriores, para comparar |
 | `maria-jose/melara.html` | Melara Glow en construcción (sin enlazar de momento) |
